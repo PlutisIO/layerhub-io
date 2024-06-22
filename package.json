@@ -1,7 +1,7 @@
 {
   "name": "layerhub-plutis-io",
   "scripts": {
-    "build": "pnpm turbo run build"
+    "build": "node init && pnpm turbo run build"
   },
   "devDependencies": {
     "@changesets/cli": "^2.22.0",

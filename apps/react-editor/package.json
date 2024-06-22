@@ -6,7 +6,7 @@
   "private": true,
   "scripts": {
     "webpack": "webpack",
-    "dev": "webpack serve --open --config webpack.dev.js"
+    "dev": "node init && webpack serve --open --config webpack.dev.js"
   },
   "license": "ISC",
   "dependencies": {
